@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title id="pageTitle">Página No Encontrada (Error 404) | LibreGol TV</title>
-  <meta name="description" content="Agenda deportiva y señales oficiales de fútbol en vivo en LibreGol TV.">
+  <title>Página No Encontrada (Error 404) | LibreGol TV</title>
+  <meta name="description" content="La página solicitada no existe o ha sido movida. Consulta la agenda de partidos, horarios y guía oficial de canales de fútbol en LibreGol TV.">
   <meta name="robots" content="noindex, follow">
 
   <!-- Favicon Suite -->
@@ -14,7 +14,6 @@
   <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192x192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/img/apple-touch-icon.png">
 
-  <!-- Root-Relative Stylesheet -->
   <link rel="stylesheet" href="/css/main.min.css?v=5.0">
 
   <style>
@@ -75,218 +74,6 @@
     }
   </style>
 
-  <!-- Pre-load Match Data for Dynamic Route Hydration -->
-  <script src="/js/agenda-data.js?v=6.0"></script>
-  <!-- Authentic TV Broadcast Match/Channel Preview Overlay Styles -->
-  <style>
-  .play-smart-overlay {
-    position: absolute;
-    inset: 0;
-    z-index: 35;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    align-items: center;
-    background-image: url('/img/players/frame_match_campnou.jpg');
-    background-size: cover;
-    background-position: center;
-    cursor: pointer;
-    transition: opacity 0.3s ease, visibility 0.3s ease;
-    user-select: none;
-    padding: 0.85rem 1.15rem;
-    overflow: hidden;
-  }
-  .broadcast-top-bar {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    z-index: 2;
-  }
-  .broadcast-live-badge {
-    background: rgba(220, 38, 38, 0.92);
-    color: #ffffff;
-    font-size: 0.72rem;
-    font-weight: 800;
-    padding: 3px 8px;
-    border-radius: 4px;
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    letter-spacing: 0.4px;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
-  }
-  .live-dot-pulse {
-    width: 6px;
-    height: 6px;
-    background: #ffffff;
-    border-radius: 50%;
-    display: inline-block;
-    animation: pulseDot 1.4s infinite;
-  }
-  @keyframes pulseDot {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.3; transform: scale(0.7); }
-  }
-  .broadcast-cc-badge {
-    background: #000000;
-    color: #ffffff;
-    font-family: monospace, sans-serif;
-    font-size: 0.82rem;
-    font-weight: 900;
-    padding: 2px 7px;
-    border-radius: 4px;
-    border: 1.5px solid rgba(255, 255, 255, 0.65);
-    letter-spacing: 1px;
-  }
-  .broadcast-play-triangle {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.6));
-    transition: transform 0.2s ease, filter 0.2s;
-    z-index: 2;
-  }
-  .play-smart-overlay:hover .broadcast-play-triangle {
-    transform: translate(-50%, -50%) scale(1.15);
-    filter: drop-shadow(0 6px 22px rgba(255, 255, 255, 0.6));
-  }
-  .triangle-svg polygon {
-    transition: fill 0.2s ease;
-  }
-  .play-smart-overlay:hover .triangle-svg polygon {
-    fill: rgba(255, 255, 255, 0.98);
-  }
-  .broadcast-match-bar {
-    width: 92%;
-    max-width: 620px;
-    background: rgba(255, 255, 255, 0.95);
-    backdrop-filter: blur(6px);
-    border-radius: 8px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 0.45rem 1rem;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
-    margin-bottom: 0.25rem;
-    z-index: 2;
-  }
-  .bm-team {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    flex: 1;
-  }
-  .bm-home {
-    justify-content: flex-start;
-  }
-  .bm-away {
-    justify-content: flex-end;
-  }
-  .bm-logo {
-    width: 28px;
-    height: 28px;
-    object-fit: contain;
-  }
-  .bm-name {
-    font-size: 0.9rem;
-    font-weight: 800;
-    color: #0f172a;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    max-width: 140px;
-  }
-  .bm-center {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 0 10px;
-    border-left: 1px solid #e2e8f0;
-    border-right: 1px solid #e2e8f0;
-  }
-  .bm-league-badge {
-    font-size: 0.72rem;
-    font-weight: 800;
-    color: #16a34a;
-    text-transform: uppercase;
-    letter-spacing: 0.4px;
-  }
-  .bm-venue {
-    font-size: 0.65rem;
-    font-weight: 600;
-    color: #64748b;
-    white-space: nowrap;
-  }
-  @media (max-width: 640px) {
-    .play-smart-overlay {
-      padding: 6px 10px;
-    }
-    .broadcast-live-badge {
-      font-size: 0.62rem;
-      padding: 2px 6px;
-      gap: 4px;
-    }
-    .live-dot-pulse {
-      width: 5px;
-      height: 5px;
-    }
-    .broadcast-cc-badge {
-      font-size: 0.72rem;
-      padding: 1px 5px;
-    }
-    .broadcast-play-triangle svg {
-      width: 50px;
-      height: 50px;
-    }
-    .broadcast-match-bar {
-      width: 96%;
-      padding: 3px 8px;
-      border-radius: 6px;
-      margin-bottom: 2px;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
-    }
-    .bm-team {
-      gap: 5px;
-    }
-    .bm-logo {
-      width: 18px;
-      height: 18px;
-      flex-shrink: 0;
-    }
-    .bm-name {
-      max-width: 75px;
-      font-size: 0.68rem;
-      font-weight: 700;
-    }
-    .bm-center {
-      padding: 0 6px;
-    }
-    .bm-league-badge {
-      font-size: 0.62rem;
-      font-weight: 800;
-      line-height: 1.1;
-    }
-    .bm-venue {
-      display: none !important;
-    }
-  }
-  @media (max-width: 400px) {
-    .bm-name {
-      max-width: 58px;
-      font-size: 0.62rem;
-    }
-    .broadcast-play-triangle svg {
-      width: 42px;
-      height: 42px;
-    }
-    .broadcast-match-bar {
-      padding: 2px 6px;
-    }
-  }
-  </style>
-
   <!-- Google AdSense Official Tag -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8062221571362217" crossorigin="anonymous"></script>
 </head>
@@ -294,7 +81,7 @@
 
   <!-- Header -->
   <header style="background: white; border-bottom: 1px solid #e5e7eb; padding: 0.75rem 1.5rem; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 4px rgba(0,0,0,0.04);">
-    <a href="/index" class="title-header" style="display: flex; align-items: center; gap: 0.45rem; text-decoration: none; font-weight: 800; font-size: 1.25rem; color: #111827;">
+    <a href="/" class="title-header" style="display: flex; align-items: center; gap: 0.45rem; text-decoration: none; font-weight: 800; font-size: 1.25rem; color: #111827;">
       <span style="font-size: 1.35rem; margin-right: 3px;">⚽</span>
       <span>LibreGol<span style="color:#16a34a;">TV</span></span>
     </a>
@@ -303,132 +90,17 @@
     </a>
   </header>
 
-  <!-- Dynamic Content Area -->
-  <main id="mainContainer" style="width: 100%; box-sizing: border-box;">
-    <!-- Default 404 View -->
-    <div class="error-container" id="default404View">
+  <main id="mainContainer" style="width: 100%; box-sizing: border-box; flex: 1;">
+    <div class="error-container">
       <div class="error-code">404</div>
-      <h1 class="error-title">¡Partido o Página No Encontrada!</h1>
+      <h1 class="error-title">¡Página No Encontrada!</h1>
       <p class="error-desc">
-        El enlace que intentas abrir ha caducado, el partido ya ha finalizado o la dirección URL no existe. 
-        Revisa la agenda actualizada con todos los encuentros en vivo de hoy.
+        El enlace que intentas abrir ha caducado o la dirección URL no existe. Revisa nuestra cartelera actualizada con los partidos de hoy, horarios locales y guía oficial de canales de televisión.
       </p>
       <div class="error-actions">
-        <a href="/index.html#agenda" class="btn-primary">⚽ Ver Agenda de Partidos de Hoy</a>
-        <a href="/canales/index" class="btn-secondary">📺 Ver Canales en Vivo</a>
-        <a href="/articulos/alternativas-a-futbol-libre" class="btn-secondary">📖 Alternativas</a>
-      </div>
-    </div>
-
-    <!-- Dynamic Match Player Container (Injected on-the-fly for any /partidos/ URL) -->
-    <div id="dynamicMatchView" style="display: none; max-width: 900px; margin: 1.25rem auto 3rem auto; padding: 0 1rem; width: 100%; box-sizing: border-box;">
-      <h1 class="title" id="dynMatchTitle" style="font-size: 1.5rem; font-weight: 800; color: #111827; text-align: center; margin-bottom: 0.35rem;">
-        Partido en Vivo Online
-      </h1>
-      <p style="text-align: center; color: #64748b; font-size: 0.9rem; margin-top: 0; margin-bottom: 1.25rem;">
-        Torneo: <strong id="dynTournament">Fútbol en Vivo</strong> • Horario: <span id="dynKickoff">--:--</span> hs
-      </p>
-
-      <!-- Player Wrapper -->
-      <div class="stream-player-wrapper" id="streamPlayerWrapper">
-        <div class="video-display-frame" id="videoDisplayFrame" onclick="handleStreamClick()">
-          <!-- Realistic Broadcast Match/Channel Preview Overlay -->
-          <div class="play-smart-overlay" id="playSmartOverlay" onclick="handlePlayOverlayClick(event)">
-            <div class="broadcast-top-bar">
-              <span class="broadcast-live-badge"><span class="live-dot-pulse"></span> EN VIVO HD</span>
-              <span class="broadcast-cc-badge">CC</span>
-            </div>
-
-            <div class="broadcast-play-triangle">
-              <svg viewBox="0 0 100 100" width="85" height="85" class="triangle-svg">
-                <polygon points="25,15 85,50 25,85" fill="rgba(255, 255, 255, 0.85)"/>
-              </svg>
-            </div>
-
-            <div class="broadcast-match-bar" id="broadcastMatchBar">
-              <div class="bm-team bm-home">
-                <img id="bmHomeLogo" src="/img/teams/generic.svg" alt="Local" class="bm-logo">
-                <span id="bmHomeName" class="bm-name">LOCAL</span>
-              </div>
-              <div class="bm-center">
-                <span class="bm-league-badge" id="bmLeague">LIBREGOL TV HD</span>
-                <span class="bm-venue" id="bmVenue">Señal Oficial en Directo</span>
-              </div>
-              <div class="bm-team bm-away">
-                <span id="bmAwayName" class="bm-name">VISITANTE</span>
-                <img id="bmAwayLogo" src="/img/teams/generic.svg" alt="Visitante" class="bm-logo">
-              </div>
-            </div>
-          </div>
-
-          <div class="screen-connecting" id="screenConnecting">
-            <div class="connecting-content">
-              <h3 class="connecting-title">Conectando...</h3>
-              <p class="connecting-desc">Cargando la señal deportiva oficial en HD.</p>
-            </div>
-          </div>
-          <div class="screen-playing" id="screenPlaying" style="display: none;">
-            <div class="player-buffer-center">
-              <div class="buffer-arc-spinner"></div>
-            </div>
-            <div class="player-controls-overlay" onclick="event.stopPropagation()">
-              <div class="controls-timeline-track">
-                <div class="controls-buffer-bar"></div>
-                <div class="controls-playhead-dot"></div>
-              </div>
-              <div class="controls-buttons-bar">
-                <div class="controls-left">
-                  <button type="button" class="btn-ctrl" id="btnPlayPause" onclick="togglePlayPause()" title="Pausar">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
-                  </button>
-                  <span class="ctrl-time" id="ctrlTime">0:00</span>
-                </div>
-                <div class="controls-right">
-                  <button type="button" class="btn-ctrl" id="btnVolume" onclick="toggleMute()" title="Silenciar">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>
-                  </button>
-                  <button type="button" class="btn-ctrl" id="btnFullscreen" onclick="toggleFullscreen()" title="Pantalla completa">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7 14H5v5h5v-2H7v-3zm-2-4h2V7h3V5H5v5zm12 7h-3v2h5v-5h-2v3zM14 5v2h3v3h2V5h-5z"/></svg>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="stream-under-bar">
-          <div class="stream-status-left">
-            <span class="stream-status-dot"></span>
-            <span class="stream-status-text" id="streamStatusText">Señal Oficial HD · conectado</span>
-          </div>
-          <button type="button" class="btn-stream-reload" id="btnStreamReload" onclick="triggerReload()" title="Recargar">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/>
-            </svg>
-            <span>Recargar</span>
-          </button>
-        </div>
-
-        <!-- Dynamic Channel Pills -->
-        <div class="stream-sources-row" id="dynSourcesRow">
-          <button type="button" class="source-pill-btn active" data-source-id="f1" onclick="selectSource('f1', 'Señal 1 HD')">
-            Señal 1 HD
-          </button>
-          <button type="button" class="source-pill-btn" data-source-id="f2" onclick="selectSource('f2', 'Señal 2 Full HD')">
-            Señal 2 Full HD
-          </button>
-          <button type="button" class="source-pill-btn" data-source-id="f3" onclick="selectSource('f3', 'Señal Internacional')">
-            Señal Internacional
-          </button>
-        </div>
-      </div>
-
-
-      <!-- Quick Back to Agenda Button -->
-      <div style="text-align: center; margin-top: 2rem;">
-        <a href="/index.html#agenda" class="btn-primary" style="display: inline-flex;">
-          ⚽ Volver a la Agenda Completa
-        </a>
+        <a href="/partidos-de-hoy" class="btn-primary">⚽ Ver Partidos de Hoy</a>
+        <a href="/canales/index" class="btn-secondary">📺 Directorio de Canales</a>
+        <a href="/articulos/" class="btn-secondary">📖 Guías y Artículos</a>
       </div>
     </div>
   </main>
@@ -436,9 +108,9 @@
   <!-- Footer -->
   <footer class="footer-clean" style="margin-top: auto;">
     <div class="footer-clean-inner">
-      <span class="footer-title">LibreGol TV 2026 — Agenda deportiva y programación de fútbol en vivo.</span>
+      <span class="footer-title">LibreGol TV 2026 — Agenda deportiva, horarios y guía oficial de canales de fútbol.</span>
       <ul class="footer-links-clean">
-        <li><a href="/articulos/alternativas-a-futbol-libre">Alternativas</a></li>
+        <li><a href="/articulos/">Guías y Artículos</a></li>
         <li><a href="/legal/aviso-legal-dmca">Aviso Legal & DMCA</a></li>
         <li><a href="/legal/politica-de-privacidad">Privacidad</a></li>
         <li><a href="/legal/nosotros">Nosotros</a></li>
@@ -446,225 +118,5 @@
       </ul>
     </div>
   </footer>
-
-  <!-- Smart Hydration Script -->
-  <script>
-    const REAL_FRAMES = [
-      "frame_channel_bumper.jpg", "frame_keeper_save.jpg", "frame_match_action.jpg",
-      "frame_match_campnou.jpg", "frame_match_midfield.jpg", "frame_penalty_box.jpg",
-      "frame_press_room.jpg", "frame_stadium_bernabeu.jpg", "frame_stadium_sansiro.jpg",
-      "frame_stadium_wembley.jpg", "player_bg_1.jpg", "player_bg_2.jpg", "player_bg_3.jpg",
-      "player_bg_4.jpg", "player_bg_5.jpg", "player_bg_6.jpg", "user_broadcast_che_stk.jpg",
-      "user_frame_03.jpg", "user_frame_04.jpg", "user_frame_06.jpg", "user_frame_08.jpg",
-      "user_frame_10.jpg", "user_frame_11.jpg", "user_frame_12.jpg", "user_frame_13.jpg",
-      "user_frame_14.jpg", "user_frame_15.jpg", "user_frame_16.jpg", "user_frame_17.jpg",
-      "user_frame_18.jpg", "user_frame_19.jpg", "user_frame_20.jpg", "user_frame_21.jpg",
-      "user_frame_22.jpg", "user_frame_23.jpg", "user_interview_klopp.jpg",
-      "user_interview_mourinho.jpg", "user_match_goal_net.jpg",
-      "user_stadium_bernabeu_tifo.jpg", "user_stadium_inter_fans.jpg"
-    ];
-
-    function getFrameForMatch(str) {
-      if (!str) return "/img/players/frame_match_campnou.jpg";
-      let hash = 0;
-      for (let i = 0; i < str.length; i++) {
-        hash = (hash << 5) - hash + str.charCodeAt(i);
-        hash |= 0;
-      }
-      const idx = Math.abs(hash) % REAL_FRAMES.length;
-      return "/img/players/" + REAL_FRAMES[idx];
-    }
-
-    const TEAM_CRESTS = {
-      "boca": "/img/teams/boca.svg",
-      "river": "/img/teams/river.svg",
-      "real madrid": "/img/teams/realmadrid.svg",
-      "barcelona": "/img/teams/barcelona.svg",
-      "manchester city": "/img/teams/mancity.svg",
-      "liverpool": "/img/teams/liverpool.svg",
-      "america": "/img/teams/america.svg",
-      "chivas": "/img/teams/chivas.svg",
-      "flamengo": "/img/teams/flamengo.svg",
-      "palmeiras": "/img/teams/palmeiras.svg",
-      "alianza": "/img/teams/alianza.svg",
-      "universitario": "/img/teams/universitario.svg",
-      "ldu": "/img/teams/ldu.svg"
-    };
-
-    function getTeamCrest(name) {
-      if (!name) return "/img/teams/generic.svg";
-      const norm = name.toLowerCase();
-      for (const key of Object.keys(TEAM_CRESTS)) {
-        if (norm.includes(key)) return TEAM_CRESTS[key];
-      }
-      return "/img/teams/generic.svg";
-    }
-
-    function handlePlayOverlayClick(e) {
-      if (e) e.stopPropagation();
-      const ov = document.getElementById("playSmartOverlay");
-      if (ov) {
-        ov.style.opacity = "0";
-        setTimeout(() => {
-          ov.style.display = "none";
-        }, 300);
-      }
-      handleStreamClick();
-    }
-
-    let isPlaying = false;
-    let isMuted = false;
-    let reloadTimer = null;
-    let timeSeconds = 0;
-    let timerInterval = null;
-
-    function handleStreamClick() {
-      if (!isPlaying) {
-        const sc = document.getElementById("screenConnecting");
-        const sp = document.getElementById("screenPlaying");
-        if (sc && sp) {
-          sc.style.display = "none";
-          sp.style.display = "block";
-          isPlaying = true;
-          startPlaybackTimer();
-        }
-      }
-    }
-
-    function togglePlayPause() {
-      const btn = document.getElementById("btnPlayPause");
-      if (!isPlaying) {
-        handleStreamClick();
-        return;
-      }
-      if (timerInterval) {
-        clearInterval(timerInterval);
-        timerInterval = null;
-        if (btn) btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
-      } else {
-        startPlaybackTimer();
-        if (btn) btn.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>';
-      }
-    }
-
-    function toggleMute() {
-      isMuted = !isMuted;
-      const btn = document.getElementById("btnVolume");
-      if (btn) {
-        btn.innerHTML = isMuted 
-          ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z"/></svg>'
-          : '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/></svg>';
-      }
-    }
-
-    function toggleFullscreen() {
-      const el = document.getElementById("streamPlayerWrapper");
-      if (!el) return;
-      if (!document.fullscreenElement) {
-        el.requestFullscreen().catch(() => {});
-      } else {
-        document.exitFullscreen().catch(() => {});
-      }
-    }
-
-    function triggerReload() {
-      const sc = document.getElementById("screenConnecting");
-      const sp = document.getElementById("screenPlaying");
-      const st = document.getElementById("streamStatusText");
-      if (sc && sp) {
-        sp.style.display = "none";
-        sc.style.display = "block";
-        isPlaying = false;
-        if (timerInterval) clearInterval(timerInterval);
-        if (st) st.textContent = "Reconectando señal en HD...";
-        clearTimeout(reloadTimer);
-        reloadTimer = setTimeout(() => {
-          handleStreamClick();
-          if (st) st.textContent = "Señal Oficial HD · conectado";
-        }, 1200);
-      }
-    }
-
-    function selectSource(sourceId, sourceName) {
-      document.querySelectorAll(".source-pill-btn").forEach(b => b.classList.remove("active"));
-      const activeBtn = document.querySelector(`.source-pill-btn[data-source-id="${sourceId}"]`);
-      if (activeBtn) activeBtn.classList.add("active");
-      const st = document.getElementById("streamStatusText");
-      if (st) st.textContent = `${sourceName} · conectando...`;
-      triggerReload();
-    }
-
-    function startPlaybackTimer() {
-      if (timerInterval) clearInterval(timerInterval);
-      timerInterval = setInterval(() => {
-        timeSeconds++;
-        const mins = Math.floor(timeSeconds / 60);
-        const secs = timeSeconds % 60;
-        const el = document.getElementById("ctrlTime");
-        if (el) el.textContent = `${mins}:${secs < 10 ? '0' : ''}${secs}`;
-      }, 1000);
-    }
-
-    // --- Dynamic Match Hydration Engine ---
-    (function initDynamicPlayer() {
-      const path = window.location.pathname;
-      if (!path.includes("/partidos/")) return;
-
-      const slugMatch = path.match(/\/partidos\/([^\/\?#]+)\.html/i);
-      const slug = slugMatch ? slugMatch[1] : "";
-      if (!slug) return;
-
-      // Clean teams from slug (e.g. "feyenoord-vs-utrecht")
-      const cleanName = slug.split("-vs-").map(s => {
-        return s.split("-").map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
-      }).join(" vs ");
-
-      // Check if match exists in window.LIBREGOL_MATCHES
-      const matches = window.LIBREGOL_MATCHES || [];
-      const match = matches.find(m => m.slug === slug);
-
-      const titleText = match ? `${match.homeTeam} vs ${match.awayTeam}` : cleanName;
-      const tournament = match ? match.tournament : "Fútbol en Vivo";
-      const channels = (match && match.channels && match.channels.length) ? match.channels : ["Señal Principal HD", "Opción 2 Full HD", "Señal Internacional"];
-
-      // Update Page Elements
-      document.getElementById("pageTitle").textContent = `${titleText} en vivo online - LibreGol TV`;
-      document.getElementById("dynMatchTitle").textContent = `${titleText} en vivo online`;
-      document.getElementById("dynTournament").textContent = tournament;
-
-      const urlParams = new URLSearchParams(window.location.search);
-      const reqCanal = urlParams.get('canal');
-
-      let activeChannel = channels[0];
-      if (reqCanal) {
-        if (!channels.includes(reqCanal)) {
-          channels.unshift(reqCanal);
-        }
-        activeChannel = reqCanal;
-      }
-
-      // Update channels row
-      const sourcesRow = document.getElementById("dynSourcesRow");
-      if (sourcesRow && channels.length) {
-        sourcesRow.innerHTML = channels.map((ch, idx) => `
-          <button type="button" class="source-pill-btn ${ch === activeChannel ? 'active' : ''}" data-source-id="f${idx+1}" onclick="selectSource('f${idx+1}', '${ch}')">
-            ${ch}
-          </button>
-        `).join("");
-      }
-
-      const statusText = document.getElementById("streamStatusText");
-      if (statusText) {
-        statusText.textContent = `${activeChannel} · conectado`;
-      }
-
-      // Hide 404 and show Dynamic Match View
-      document.getElementById("default404View").style.display = "none";
-      document.getElementById("dynamicMatchView").style.display = "block";
-
-      // Auto start connecting player
-      
-    })();
-  </script>
 </body>
 </html>

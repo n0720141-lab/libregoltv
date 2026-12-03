@@ -550,12 +550,12 @@ document.addEventListener("DOMContentLoaded", () => {
               No hay partidos programados para ${isTomorrow ? 'mañana' : 'hoy'} en este momento
             </strong>
             <p style="font-size: 0.875rem; color: #64748b; margin-bottom: 1.25rem;">
-              Los canales deportivos siguen transmitiendo en vivo las 24 horas del día.
+              Puedes consultar los horarios habituales y operadores oficiales en el directorio de canales.
             </p>
             <div style="display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap;">
-              <a href="/canales/espn-deportes" style="background: #16a34a; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Ver ESPN en Vivo</a>
-              <a href="/canales/tyc-sports-argentina" style="background: #0284c7; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Ver TyC Sports</a>
-              <a href="/canales/directv-sports" style="background: #1e293b; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Ver DSports</a>
+              <a href="/canales/espn-deportes" style="background: #16a34a; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Guía ESPN</a>
+              <a href="/canales/tyc-sports-argentina" style="background: #0284c7; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Guía TyC Sports</a>
+              <a href="/canales/directv-sports" style="background: #1e293b; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Guía DSports</a>
             </div>
           </li>
         `;
@@ -657,8 +657,8 @@ document.addEventListener("DOMContentLoaded", () => {
               </div>
               <div class="scoreboard-actions-col">
                 ${statusBadgeHtml}
-                <a href="${resolveChannelHref(primaryChannel)}" class="btn-details-live" title="Ver señal de ${primaryChannel} para ${match.homeTeam} vs ${match.awayTeam}">
-                  <span>▶ Transmisión</span>
+                <a href="${resolveChannelHref(primaryChannel)}" class="btn-details-live" title="Consultar guía de ${primaryChannel} para ${match.homeTeam} vs ${match.awayTeam}">
+                  <span>📺 Dónde Ver</span>
                 </a>
                 <button type="button" class="match-voting-toggle-btn" onclick="toggleVotingBox('${match.id}')" title="Ver o dejar pronóstico">
                   🗳️ Pronóstico

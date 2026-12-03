@@ -947,9 +947,17 @@ def compile_master_sitemap():
     }
 
     urls = []
-    # 1. Root HTML files
-    for f in os.listdir(BASE_DIR):
-        if f.endswith(".html") and f != "404.html":
+    # 1. Root HTML files (exclude 404 & root legal aliases whose canonical is /legal/...)
+    exclude_root = {
+        "404.html",
+        "aviso-legal-dmca.html",
+        "contacto.html",
+        "nosotros.html",
+        "politica-de-privacidad.html",
+        "terminos-y-condiciones.html",
+    }
+    for f in sorted(os.listdir(BASE_DIR)):
+        if f.endswith(".html") and f not in exclude_root:
             rel_path = "" if f == "index.html" else f[:-5]
             prio = static_priority.get(f, 0.7)
             freq = "always" if f in ["index.html", "partidos-de-hoy.html", "marcadores.html"] else "daily"
@@ -971,11 +979,11 @@ def compile_master_sitemap():
             if f.endswith(".html"):
                 urls.append((f"{base_url}/articulos/{f[:-5]}", "weekly", 0.7))
 
-    # 4. Legal
+    # 4. Legal (canonical URLs only)
     legal_dir = os.path.join(BASE_DIR, "legal")
     if os.path.isdir(legal_dir):
-        for f in os.listdir(legal_dir):
-            if f.endswith(".html"):
+        for f in sorted(os.listdir(legal_dir)):
+            if f.endswith(".html") and f != "aviso-legal.html":
                 urls.append((f"{base_url}/legal/{f[:-5]}", "monthly", 0.4))
 
 
