@@ -115,12 +115,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://libregoltv.online/canales/espn-premium-argentina</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://libregoltv.online/canales/fox-sports-1</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
@@ -128,6 +122,24 @@
   </url>
   <url>
     <loc>https://libregoltv.online/canales/gol-peru</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://libregoltv.online/canales/guia-espn-arg</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://libregoltv.online/canales/guia-tnt-arg</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://libregoltv.online/canales/guia-tyc-arg</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -163,19 +175,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://libregoltv.online/canales/tnt-sports-hd</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://libregoltv.online/canales/tudn</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://libregoltv.online/canales/tyc-sports-argentina</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -265,7 +265,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://libregoltv.online/articulos/index</loc>
+    <loc>https://libregoltv.online/articulos/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

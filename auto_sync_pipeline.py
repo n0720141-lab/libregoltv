@@ -967,7 +967,7 @@ def compile_master_sitemap():
     # 2. Canales
     canales_dir = os.path.join(BASE_DIR, "canales")
     if os.path.isdir(canales_dir):
-        for f in os.listdir(canales_dir):
+        for f in sorted(os.listdir(canales_dir)):
             if f.endswith(".html"):
                 sub_path = "canales/" if f == "index.html" else f"canales/{f[:-5]}"
                 urls.append((f"{base_url}/{sub_path}", "daily", 0.8))
@@ -975,9 +975,10 @@ def compile_master_sitemap():
     # 3. Articulos
     articulos_dir = os.path.join(BASE_DIR, "articulos")
     if os.path.isdir(articulos_dir):
-        for f in os.listdir(articulos_dir):
+        for f in sorted(os.listdir(articulos_dir)):
             if f.endswith(".html"):
-                urls.append((f"{base_url}/articulos/{f[:-5]}", "weekly", 0.7))
+                sub_path = "articulos/" if f == "index.html" else f"articulos/{f[:-5]}"
+                urls.append((f"{base_url}/{sub_path}", "weekly", 0.7))
 
     # 4. Legal (canonical URLs only)
     legal_dir = os.path.join(BASE_DIR, "legal")

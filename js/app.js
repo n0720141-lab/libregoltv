@@ -554,7 +554,7 @@ document.addEventListener("DOMContentLoaded", () => {
             </p>
             <div style="display: flex; gap: 0.5rem; justify-content: center; flex-wrap: wrap;">
               <a href="/canales/espn-deportes" style="background: #16a34a; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Guía ESPN</a>
-              <a href="/canales/tyc-sports-argentina" style="background: #0284c7; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Guía TyC Sports</a>
+              <a href="/canales/guia-tyc-arg" style="background: #0284c7; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Guía TyC Sports</a>
               <a href="/canales/directv-sports" style="background: #1e293b; color: white; padding: 0.5rem 1rem; border-radius: 6px; font-weight: 700; text-decoration: none; font-size: 0.85rem;">Guía DSports</a>
             </div>
           </li>
@@ -584,14 +584,14 @@ document.addEventListener("DOMContentLoaded", () => {
       const ext = isFile ? ".html" : "";
       const prefix = isFile ? "canales/" : "/canales/";
       let base = prefix + "espn-deportes" + ext;
-      if (norm.includes("espn premium")) base = prefix + "espn-premium-argentina" + ext;
+      if (norm.includes("espn premium")) base = prefix + "guia-espn-arg" + ext;
       else if (norm.includes("espn 2") || norm.includes("espn2")) base = prefix + "espn-2" + ext;
       else if (norm.includes("espn 3") || norm.includes("espn3")) base = prefix + "espn-3" + ext;
       else if (norm.includes("espn 4") || norm.includes("espn4")) base = prefix + "espn-4" + ext;
       else if (norm.includes("espn") || norm.includes("disney") || norm.includes("star+")) base = prefix + "espn-deportes" + ext;
-      else if (norm.includes("tyc")) base = prefix + "tyc-sports-argentina" + ext;
+      else if (norm.includes("tyc")) base = prefix + "guia-tyc-arg" + ext;
       else if (norm.includes("fox")) base = prefix + "fox-sports-1" + ext;
-      else if (norm.includes("tnt")) base = prefix + "tnt-sports-hd" + ext;
+      else if (norm.includes("tnt")) base = prefix + "guia-tnt-arg" + ext;
       else if (norm.includes("dsports 2") || norm.includes("directv 2")) base = prefix + "directv-sports-2" + ext;
       else if (norm.includes("dsports +") || norm.includes("plus")) base = prefix + "dsports-plus" + ext;
       else if (norm.includes("dsports") || norm.includes("directv")) base = prefix + "directv-sports" + ext;

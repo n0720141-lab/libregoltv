@@ -918,7 +918,7 @@ window.LIBREGOL_CHANNELS = [
     logo: "img/canales/dsports_2.webp"
   },
   {
-    slug: "tyc-sports-argentina",
+    slug: "guia-tyc-arg",
     name: "TyC Sports",
     country: "Argentina 🇦🇷",
     description: "Líder en fútbol argentino, Copa Argentina y Eliminatorias en vivo.",
@@ -932,14 +932,14 @@ window.LIBREGOL_CHANNELS = [
     logo: "img/canales/espn.webp"
   },
   {
-    slug: "espn-premium-argentina",
+    slug: "guia-espn-arg",
     name: "ESPN Premium",
     country: "Argentina 🇦🇷",
     description: "Transmisión oficial del Pack Fútbol de la Liga Profesional Argentina.",
     logo: "img/canales/espn_premium.webp"
   },
   {
-    slug: "tnt-sports-hd",
+    slug: "guia-tnt-arg",
     name: "TNT Sports",
     country: "Argentina 🇦🇷",
     description: "Fútbol argentino en vivo, análisis de cada fecha y clásicos.",
@@ -1030,7 +1030,7 @@ def update_sitemap(matches):
 
   <!-- Channels Hub & Channels -->
   <url>
-    <loc>https://libregoltv.online/canales/index.html</loc>
+    <loc>https://libregoltv.online/canales/.html</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
@@ -1066,7 +1066,7 @@ def update_sitemap(matches):
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://libregoltv.online/canales/tyc-sports-argentina.html</loc>
+    <loc>https://libregoltv.online/canales/guia-tyc-arg.html</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -1078,13 +1078,13 @@ def update_sitemap(matches):
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://libregoltv.online/canales/espn-premium-argentina.html</loc>
+    <loc>https://libregoltv.online/canales/guia-espn-arg.html</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://libregoltv.online/canales/tnt-sports-hd.html</loc>
+    <loc>https://libregoltv.online/canales/guia-tnt-arg.html</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>

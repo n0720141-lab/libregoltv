@@ -68,7 +68,7 @@
         <a href="/marcadores">Marcadores</a>
         <a href="/futbol-en-la-tv">Fútbol en TV</a>
         <a href="/posiciones">Posiciones</a>
-        <a href="/canales/index">Canales</a>
+        <a href="/canales/">Canales</a>
         <a href="/articulos/">Guías</a>
       </nav>
     </div>
@@ -147,13 +147,13 @@
 
       function mapChannelSlug(name) {
         const n = (name || "").toLowerCase();
-        if (n.includes("espn premium")) return "/canales/espn-premium-argentina";
+        if (n.includes("espn premium")) return "/canales/guia-espn-arg";
         if (n.includes("espn 2")) return "/canales/espn-2";
         if (n.includes("espn 3")) return "/canales/espn-3";
         if (n.includes("espn 4")) return "/canales/espn-4";
         if (n.includes("espn") || n.includes("disney")) return "/canales/espn-deportes";
-        if (n.includes("tyc")) return "/canales/tyc-sports-argentina";
-        if (n.includes("tnt")) return "/canales/tnt-sports-hd";
+        if (n.includes("tyc")) return "/canales/guia-tyc-arg";
+        if (n.includes("tnt")) return "/canales/guia-tnt-arg";
         if (n.includes("fox")) return "/canales/fox-sports-1";
         if (n.includes("dsports 2")) return "/canales/directv-sports-2";
         if (n.includes("dsports+") || n.includes("plus")) return "/canales/dsports-plus";
